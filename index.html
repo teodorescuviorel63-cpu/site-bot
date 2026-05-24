@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>YourDayBot – Official Site</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+    header {
+      background: #020617;
+      padding: 20px;
+      border-bottom: 1px solid #1f2937;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    nav a {
+      color: #93c5fd;
+      margin-right: 15px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 16px 40px;
+    }
+    section {
+      margin-bottom: 40px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #1f2937;
+    }
+    h2 {
+      color: #bfdbfe;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 12px;
+      color: #6b7280;
+      border-top: 1px solid #1f2937;
+      background: #020617;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>YourDayBot</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#tos">Terms of Service</a>
+      <a href="#privacy">Privacy Policy</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <h2>About YourDayBot</h2>
+      <p>YourDayBot is a multifunctional Discord bot designed to make your day easier, with moderation, utility, and fun features for your server.</p>
+    </section>
+
+    <section id="tos">
+      <h2>Terms of Service</h2>
+      <p>By using YourDayBot, you agree to follow Discord’s Terms of Service and Community Guidelines.</p>
+      <p>The developer may modify or disable the bot at any time.</p>
+      <p>The bot is provided “as is” without warranties of any kind.</p>
+      <p>For any issues related to the bot, you can contact the developer at: <strong>at9228537@gmail.com</strong>.</p>
+    </section>
+
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p>YourDayBot may store minimal data such as user IDs and server settings, only as needed for its features to work.</p>
+      <p>No sensitive personal data (such as real names, addresses, or passwords) is intentionally collected.</p>
+      <p>Data is never sold or shared with third parties, except if required by law.</p>
+      <p>If you want data related to your server to be removed, you can contact: <strong>at9228537@gmail.com</strong>.</p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> YourDayBot. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
